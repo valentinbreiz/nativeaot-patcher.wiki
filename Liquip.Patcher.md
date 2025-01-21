@@ -18,7 +18,7 @@ The **Liquip.Patcher.PlugScanner** analyzes the assembly to:
 - Validate the presence of plugs.
 
 ### Step 2: Patching
-The **PlugPatcher**:
+The **Liquip.Patcher.PlugPatcher**:
 - Applies plugs to the identified methods, variables, and types.
 - Generates a transformed assembly ready for NativeAOT compilation.
 
@@ -57,6 +57,5 @@ NativeAOT lacks runtime reflection and dynamic method generation, which `System.
 - **Source Files**:
   - `PlugPatcher.cs`
   - `PlugScanner.cs`
-  - `PatcherTask.cs`
 - **Related Documentation**:
   - [NativeAOT Limitations](https://github.com/dotnet/runtime/blob/main/src/coreclr/nativeaot/docs/limitations.md)
