@@ -6,37 +6,18 @@ The ultimate goal of Liquip.Patcher is to extend support for the **entire .NET C
 
 ---
 
-## Core Components
-
-### 1. PlugPatcher
-- **Role**: Applies plugs to methods, variables, and types in .NET assemblies (.dll files).
-- **How It Works**:
-  - Replaces methods with custom implementations.
-  - Replaces types and variables (WIP).
-- **Example Use**: Replacing `System.Console.WriteLine` with a platform-specific implementation.
-
-### 2. PlugScanner
-- **Role**: Detects methods, variables, and types that require plugs.
-- **How It Works**:
-  - Scans assemblies for attributes like `PlugAttribute`.
-  - Creates a map of required plugs and validates their availability.
-- **Example Use**: Identifying missing plugs in the .NET Core runtime libraries.
-
----
-
 ## Workflow
 
+### Step 0: Analyzing
+The **Liquip.Patcher.Analyzer** analyzes the assembly to:
+- Check for errors and outputs them while compiling.
+
 ### Step 1: Scanning
-The **PlugScanner** analyzes the assembly to:
+The **Liquip.Patcher.PlugScanner** analyzes the assembly to:
 - Identify methods and types requiring plugs.
 - Validate the presence of plugs.
 
-### Step 2: Validation
-The **PatcherTask**:
-- Checks for missing or incompatible plugs.
-- Logs any issues for manual review.
-
-### Step 3: Patching
+### Step 2: Patching
 The **PlugPatcher**:
 - Applies plugs to the identified methods, variables, and types.
 - Generates a transformed assembly ready for NativeAOT compilation.
@@ -48,7 +29,7 @@ The **PlugPatcher**:
 NativeAOT lacks runtime reflection and dynamic method generation, which `System.Console.WriteLine` relies on.
 
 ### Solution
-- **Plug Implementation**: Replace `Console.WriteLine` with a custom implementation that directly writes to the underlying platform output stream.
+- **Plug Implementation**: Replace `Console.WriteLine` with a custom implementation that directly writes to the underlying platform output stream (eg. EFI console).
 - **Process**:
   - Identify `Console.WriteLine` using the **PlugScanner**.
   - Replace the method with a platform-specific implementation using **PlugPatcher**.
