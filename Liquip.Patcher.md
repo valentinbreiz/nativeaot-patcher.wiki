@@ -67,6 +67,7 @@ Tests patched assemblies for runtime behavior on NativeAOT.
 ---
 
 ## Future Enhancements
+- **Assembly plugs**: Support assembly plugs to fill "holes" when native calls.
 - **Comprehensive Plug Coverage**: Expand support to cover the entire .NET Core framework.
 
 ---
