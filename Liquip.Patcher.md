@@ -16,6 +16,7 @@ The **Liquip.Patcher.Analyzer** analyzes the assembly to:
 The **Liquip.Patcher.PlugScanner** analyzes the assembly to:
 - Identify methods and types requiring plugs.
 - Validate the presence of plugs.
+- Creating a list of "holes" and a list of plug references.
 
 ### Step 2: Patching
 The **Liquip.Patcher.PlugPatcher**:
@@ -39,12 +40,29 @@ NativeAOT lacks runtime reflection and dynamic method generation, which `System.
 ## Testing
 
 ### Available Unit Tests
-- **PlugScannerTests**:
-  - Validates that all required plugs are detected correctly.
-- **PlugPatcherTests**:
-  - Ensures that plugs are applied successfully to target methods and types.
+- **Liquip.Patcher.Tests**:
+Validates that all required plugs are detected correctly.
+    - PatchObjectWithAThis_ShouldPlugInstanceCorrectly
+    - PatchConstructor_ShouldPlugCtorCorrectly
+    - PatchType_ShouldReplaceAllMethodsCorrectly
+    - PatchType_ShouldPlugAssembly
+    - AddMethod_BehaviorBeforeAndAfterPlug
+- **Liquip.Scanner.Tests**:
+Ensures that plugs are applied successfully to target methods and types.
+    - LoadPlugMethods_ShouldReturnPublicStaticMethods
+    - LoadPlugMethods_ShouldReturnEmpty_WhenNoMethodsExist
+    - LoadPlugMethods_ShouldContainAddMethod_WhenPlugged
+    - LoadPlugs_ShouldFindPluggedClasses
+    - LoadPlugs_ShouldIgnoreClassesWithoutPlugAttribute
+    - LoadPlugs_ShouldHandleOptionalPlugs
+- **Liquip.Patcher.Analyzer.Test**:
+Ensures that plugs are applied successfully to target methods and types.
+    - Test_TypeNotFoundDiagnostic
+    - Test_PlugNotStaticDiagnostic
+    - Test_MethodNeedsPlugDiagnostic
+    - Test_AnalyzeAccessedMember
 - **Integration Tests**:
-  - Tests patched assemblies for runtime behavior on NativeAOT.
+Tests patched assemblies for runtime behavior on NativeAOT.
 
 ---
 
