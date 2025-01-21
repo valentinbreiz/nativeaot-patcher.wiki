@@ -41,7 +41,7 @@ NativeAOT lacks runtime reflection and dynamic method generation, which `System.
 
 ### Available Unit Tests
 - **Liquip.Patcher.Analyzer.Test**:
-Ensures that plugs are applied successfully to target methods and types.
+Validates that code does not contain plug architecture errors.
     - Test_TypeNotFoundDiagnostic
     - Test_PlugNotStaticDiagnostic
     - Test_MethodNeedsPlugDiagnostic
