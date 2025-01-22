@@ -26,9 +26,9 @@ Tests patched assemblies for runtime behavior on NativeAOT.
 ### Use
 Two options are available to run the test suite.
 
-The first one is to run the tests inside Visual Studio.
+- The first one is to run the tests inside Visual Studio.
 
-And the second is to run Liquip.Patcher.Tests using Docker. You have to go at the root of the repository and run:
+- And the second is to run Liquip.Patcher.Tests using Docker. You have to go at the root of the repository and run:
 
 `docker build -t patcher-tests .`
 
