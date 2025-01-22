@@ -31,4 +31,5 @@ The first one is to run the tests inside Visual Studio.
 And the second is to run Liquip.Patcher.Tests using Docker. You have to go at the root of the repository and run:
 
 `docker build -t patcher-tests .`
+
 `docker run --rm patcher-tests`
