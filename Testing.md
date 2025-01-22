@@ -1,4 +1,4 @@
-### Available Unit Tests
+## Available Unit Tests
 - **Liquip.Patcher.Analyzer.Test**:
 Validates that code does not contain plug architecture errors.
     - Test_TypeNotFoundDiagnostic
@@ -23,7 +23,7 @@ Ensures that plugs are applied successfully to target methods and types.
 - **Integration Tests**:
 Tests patched assemblies for runtime behavior on NativeAOT.
 
-### Use
+## Use
 Two options are available to run the test suite.
 
 - The first one is to run the tests inside Visual Studio.
