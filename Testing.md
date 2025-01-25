@@ -5,6 +5,7 @@ Validates that code does not contain plug architecture errors.
     - Test_PlugNotStaticDiagnostic
     - Test_MethodNeedsPlugDiagnostic
     - Test_AnalyzeAccessedMember
+    - Test_MethodNotImplemented
 - **Liquip.Scanner.Tests**:
 Validates that all required plugs are detected correctly. 
     - LoadPlugMethods_ShouldReturnPublicStaticMethods
