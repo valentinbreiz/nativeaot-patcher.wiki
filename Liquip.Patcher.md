@@ -48,4 +48,5 @@ NativeAOT lacks runtime reflection and dynamic method generation, which `System.
   - `PlugPatcher.cs`
   - `PlugScanner.cs`
 - **Related Documentation**:
+  - [NativeAOT Developer Workflow](https://github.com/dotnet/runtime/blob/main/docs/workflow/building/coreclr/nativeaot.md)
   - [NativeAOT Limitations](https://github.com/dotnet/runtime/blob/main/src/coreclr/nativeaot/docs/limitations.md)
