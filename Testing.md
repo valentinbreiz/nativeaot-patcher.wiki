@@ -21,7 +21,7 @@ Ensures that plugs are applied successfully to target methods and types.
     - PatchType_ShouldReplaceAllMethodsCorrectly
     - PatchType_ShouldPlugAssembly
     - AddMethod_BehaviorBeforeAndAfterPlug
-- **Integration Tests**:
+- **Liquip.ilc.Tests**:
 Tests patched assemblies for runtime behavior on NativeAOT.
 
 ## Use
