@@ -22,11 +22,6 @@ The **Liquip.Patcher.PlugScanner** analyzes the assembly to:
 The **Liquip.Patcher.PlugPatcher**:
 - Applies plugs to the identified methods, variables, and types.
 - Generates a transformed assembly ready for NativeAOT compilation.
-
-### Step 3: NativeAOT Compilation
-The **Liquip.ilc.Build**:
-- Compiles the patched dll with the ilc compiler
-- Links the compiled `.obj` with native libraries and project/package references
 ---
 
 ## Example Plug: System.Console.WriteLine
