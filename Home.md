@@ -6,3 +6,6 @@ Welcome to the nativeaot-patcher wiki!
  - [Liquip.Patcher](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.Patcher)
  - [Liquip.ilc.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.ilc.Build)
  - [Testing](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Testing)
+
+## Resources:
+ - [Cosmos Gen3: The NativeAOT Era and the End of IL2CPU?](https://valentin.bzh/posts/3)
