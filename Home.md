@@ -1,7 +1,7 @@
 Welcome to the nativeaot-patcher wiki!
 
 ![image](https://github.com/user-attachments/assets/d0cb98a5-9c61-48e4-8722-0a7dd151f86f)
-Visual by [Guillermo-Santos](https://github.com/Guillermo-Santos)
+> Visual by [Guillermo-Santos](https://github.com/Guillermo-Santos)
 
  ## Documentation
  - [Liquip.Patcher](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.Patcher)
