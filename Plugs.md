@@ -10,9 +10,16 @@ namespace Cosmos.Plugs;
 [Plug(typeof(System.IO.FileStream))]
 public class FileStream
 {
-    /* Plug fields from System.IO.FileStream */
-    [Plug]
-    public ulong classPrivateField
+    /* Plug static fields from System.IO.FileStream */
+    [Plug(Type = StaticField)]
+    public static ulong classStaticField
+    {
+         get; set;
+    }
+
+    /* Plug instance fields from System.IO.FileStream */
+    [Plug(Type = InstanceField)]
+    public static ulong classPrivateField
     {
          get; set;
     }
