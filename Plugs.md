@@ -72,7 +72,7 @@ public class FileStream
     }
     
     /* Assembly plug for System.IO.FileStream.WriteByte */
-    [Plug(Type = Native)]
+    [Plug(Type = Native, Symbol = "asm_writebyte")]
     public static void WriteByte(FileStream aThis, byte b);
 
 }
