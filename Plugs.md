@@ -66,9 +66,9 @@ public class FileStream
 
     /* Access private fields from plugged class */
     [Plug(Type = Method)]
-    public static long AccessFieldsMethod(FileStream aThis, [FieldAccess(Name = "classPrivateField")] ref long classPrivateField)
+    public static long AccessFieldsMethod(FileStream aThis, [FieldAccess(Name = "classInstanceField2")] ulong classInstanceField2)
     {
-        classPrivateField = 0;
+        classInstanceField2 = 0;
     }
     
     /* Assembly plug for System.IO.FileStream.WriteByte */
