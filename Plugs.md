@@ -32,7 +32,7 @@ public class FileStream
     }
 
     /* Assembly plug for System.IO.FileStream.WriteByte */
-    [RuntimeImport("native_writebyte")]
+    [NativePlug("native_writebyte")]
     public static void WriteByte(byte b);
 
     /* Plug field IL getter */
