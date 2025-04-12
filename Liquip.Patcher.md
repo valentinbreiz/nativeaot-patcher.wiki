@@ -1,6 +1,6 @@
 ## Overview
 
-**Liquip.Patcher** is the core component responsible for patching .NET assemblies using a CosmosOS-inspired plug system. A **plug** is a mechanism that replaces existing methods, variables, or types with custom implementations to enable platform-specific functionality ([what is a plug?](https://cosmosos.github.io/articles/Kernel/Plugs.html)). 
+**Liquip.Patcher** is the core component responsible for patching .NET assemblies using a CosmosOS-inspired plug system. A **plug** is a mechanism that replaces existing methods, variables, or types with custom implementations to enable platform-specific functionality ([what is a plug?](https://cosmosos.github.io/articles/Kernel/Plugs.html), [Plugs](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Plugs)). 
 
 The ultimate goal of Liquip.Patcher is to extend support for the **entire .NET Core framework** on **NativeAOT**, ensuring compatibility with the **CosmosOS toolkit** and functionality across multiple platforms, including x64 and ARM64.
 
