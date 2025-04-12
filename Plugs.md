@@ -1,0 +1,75 @@
+Cosmos gen3 plug template:
+
+```csharp
+using System.IO;
+
+namespace Cosmos.Plugs;
+
+[Plug(FileStream)]
+public class FileStream
+{
+    /* Add private static fields to plugged class */
+    [Expose]
+    static ulong _privateField;
+
+    /* Add private fields to plugged class */
+    [Expose]
+    ulong _privateField;
+
+    /* Add private static methods to plugged class */
+    [Expose]
+    private static void PrivateMethod()
+    {
+    }
+
+    /* Add private objects methods to plugged class */
+    [Expose]
+    private static void PrivateMethod(FileStream aThis)
+    {
+        aThis.WriteByte('a');
+    }
+
+    /* Assembly plug for System.IO.FileStream.WriteByte */
+    [RuntimeImport("native_writebyte")]
+    public static void WriteByte(byte b);
+
+    /* Plug field IL getter */
+    [Plug]
+    public static long get_classPrivateField()
+    {
+        return _privateField;
+    }
+
+    /* Plug field IL setter */
+    [Plug]
+    public static void set_classPrivateField()
+    {
+        _privateField = 0;
+    }
+
+    /* Plug non static method with aThis to access fields */
+    [Plug]
+    public static long Seek(FileStream aThis, long offset, SeekOrigin origin)
+    {
+        SomeUtilityMethod();
+        PrivateMethod();
+        _privateField = 0;
+        aThis.WriteByte('a')
+        // ...
+    }
+
+    /* Plug static method */
+    [Plug]
+    public static long StaticMethod()
+    {
+
+    }
+
+    /* Access private fields from plugged class */
+    [Plug]
+    public static long AccessFieldsMethod(FileStream aThis, [FieldAccess(Name = "classPrivateField")] long classPrivateField)
+    {
+        classPrivateField = 0;
+    }
+}
+```
