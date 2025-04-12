@@ -52,6 +52,7 @@ public class FileStream
         PrivateMethod();
         _privateInstanceField = 0;
         aThis.WriteByte('a');
+        classStaticField = 0;
         // ...
     }
 
