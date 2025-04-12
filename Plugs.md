@@ -46,11 +46,11 @@ public class FileStream
     }
 
     /* Assembly plug for System.IO.FileStream.WriteByte */
-    [NativePlug("native_writebyte")]
+    [Plug(Type = Native)]
     public static void WriteByte(FileStream aThis, byte b);
 
     /* Plug non static method with aThis to access fields */
-    [Plug]
+    [Plug(Type = Method)]
     public static long Seek(FileStream aThis, long offset, SeekOrigin origin)
     {
         PrivateMethod();
@@ -60,14 +60,14 @@ public class FileStream
     }
 
     /* Plug static method */
-    [Plug]
+    [Plug(Type = Method)]
     public static long StaticMethod()
     {
 
     }
 
     /* Access private fields from plugged class */
-    [Plug]
+    [Plug(Type = Method)]
     public static long AccessFieldsMethod(FileStream aThis, [FieldAccess(Name = "classPrivateField")] long classPrivateField)
     {
         classPrivateField = 0;
