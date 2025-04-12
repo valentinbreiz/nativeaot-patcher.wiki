@@ -12,11 +12,11 @@ public class FileStream
 {
     /* Add private static fields to plugged class */
     [Expose]
-    static ulong _privateField;
+    private static ulong _privateStaticField;
 
     /* Add private fields to plugged class */
     [Expose]
-    ulong _privateField;
+    private ulong _privateInstanceField;
 
     /* Add private static methods to plugged class */
     [Expose]
@@ -55,7 +55,7 @@ public class FileStream
     {
         PrivateMethod();
         _privateField = 0;
-        aThis.WriteByte('a')
+        aThis.WriteByte('a');
         // ...
     }
 
