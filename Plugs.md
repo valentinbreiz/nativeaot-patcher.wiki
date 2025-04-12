@@ -25,21 +25,21 @@ public class FileStream
     }
 
     /* Add private static fields to plugged class */
-    [Expose]
+    [Expose(Type = StaticField)]
     private static ulong _privateStaticField;
 
     /* Add private fields to plugged class */
-    [Expose]
-    private ulong _privateInstanceField;
+    [Expose(Type = InstanceField)]
+    private static ulong _privateInstanceField;
 
     /* Add private static methods to plugged class */
-    [Expose]
+    [Expose(Type = Method)]
     private static void PrivateStaticMethod()
     {
     }
 
     /* Add private objects methods to plugged class */
-    [Expose]
+    [Expose(Type = Method)]
     private static void PrivateInstanceMethod(FileStream aThis)
     {
         aThis.WriteByte('a');
