@@ -1,4 +1,4 @@
-Cosmos gen3 plug template (feel free to propose changes):
+## Cosmos gen3 plug template (feel free to propose changes):
 
 ```csharp
 using System.IO;
