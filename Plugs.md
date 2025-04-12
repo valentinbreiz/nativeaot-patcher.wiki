@@ -7,7 +7,7 @@ using System.IO;
 
 namespace Cosmos.Plugs;
 
-[Plug(FileStream)]
+[Plug(typeof(System.IO.FileStream))]
 public class FileStream
 {
     /* Add private static fields to plugged class */
