@@ -2,6 +2,7 @@
 
 _Feel free to propose changes_
 
+@valentinbreiz from @ascpixi proposition
 ```csharp
 using System.IO;
 
