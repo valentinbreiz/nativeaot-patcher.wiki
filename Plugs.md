@@ -10,7 +10,7 @@ namespace Cosmos.Plugs;
 [Plug(typeof(System.IO.FileStream))]
 public class FileStream
 {
-    /* Plug fields directly */
+    /* Plug fields from System.IO.FileStream */
     [Plug]
     public ulong classPrivateField
     {
