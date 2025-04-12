@@ -53,7 +53,6 @@ public class FileStream
     [Plug]
     public static long Seek(FileStream aThis, long offset, SeekOrigin origin)
     {
-        SomeUtilityMethod();
         PrivateMethod();
         _privateField = 0;
         aThis.WriteByte('a')
