@@ -10,6 +10,13 @@ namespace Cosmos.Plugs;
 [Plug(typeof(System.IO.FileStream))]
 public class FileStream
 {
+    /* Plug fields directly */
+    [Plug]
+    public ulong classPrivateField
+    {
+         get; set;
+    }
+
     /* Add private static fields to plugged class */
     [Expose]
     private static ulong _privateStaticField;
@@ -34,20 +41,6 @@ public class FileStream
     /* Assembly plug for System.IO.FileStream.WriteByte */
     [NativePlug("native_writebyte")]
     public static void WriteByte(FileStream aThis, byte b);
-
-    /* Plug field IL getter */
-    [Plug]
-    public static long get_classPrivateField()
-    {
-        return _privateInstanceField;
-    }
-
-    /* Plug field IL setter */
-    [Plug]
-    public static void set_classPrivateField()
-    {
-        _privateInstanceField = 0;
-    }
 
     /* Plug non static method with aThis to access fields */
     [Plug]
