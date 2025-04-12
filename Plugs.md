@@ -19,7 +19,7 @@ public class FileStream
 
     /* Plug instance fields from System.IO.FileStream */
     [Plug(Type = InstanceField)]
-    public static ulong classPrivateField
+    public static ulong classInstanceField
     {
          get; set;
     }
@@ -53,6 +53,7 @@ public class FileStream
         _privateInstanceField = 0;
         aThis.WriteByte('a');
         classStaticField = 0;
+        aThis.classInstanceField = 0; //or classInstanceField = 0;
         // ...
     }
 
