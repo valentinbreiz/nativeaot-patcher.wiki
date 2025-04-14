@@ -39,7 +39,7 @@ The build process, orchestrated by MSBuild using tasks and targets from the vari
     * It **modifies the IL** of target methods based on `[Plug]` attributes, replacing their bodies with the plug code.
     * The modified (patched) IL assembly (e.g., `Kernel_patched.dll`) is saved.
 
-4.  **NativeAOT Compilation (ILC: Patched IL -> Native `.obj`) - Orchestrated by `Cosmos.Ilc.Build`**:
+4.  **NativeAOT Compilation (ILC: Patched IL -> Native `.obj`) - Orchestrated by [Cosmos.Ilc.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.ilc.Build)**:
     * MSBuild targets (likely from **`Cosmos.Ilc.Build`**) invoke the .NET ILCompiler (ILC).
     * ILC processes the **patched IL assembly** (`Kernel_patched.dll`).
     * It performs tree-shaking and compiles the reachable IL into native object files (`.obj` or `.o`) for the target architecture.
