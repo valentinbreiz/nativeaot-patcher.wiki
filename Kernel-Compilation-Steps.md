@@ -33,7 +33,7 @@ The build process, orchestrated by MSBuild using tasks and targets from the vari
     * The `PatcherCodeFixProvider` offers IDE assistance.
 
 3.  **IL Patching (Mono.Cecil) - via [Cosmos.Patcher.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.Patcher)**:
-    * MSBuild targets (likely from **`Cosmos.Ilc.Build`**) execute the `PatcherTask` (from `Cosmos.Patcher.Build.Tasks`).
+    * MSBuild targets execute the `PatcherTask` (from `Cosmos.Patcher.Build.Tasks`).
     * `PatcherTask` runs the `Cosmos.Patcher` tool.
     * The tool uses **Mono.Cecil** to load the target IL assembly and plug assemblies.
     * It **modifies the IL** of target methods based on `[Plug]` attributes, replacing their bodies with the plug code.
