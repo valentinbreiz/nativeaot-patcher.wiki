@@ -32,14 +32,14 @@ The build process, orchestrated by MSBuild using tasks and targets from the vari
     * During compilation, the **`PatcherAnalyzer`** (from `Cosmos.Patcher.Analyzer`) runs, checking code against plug rules (`DiagnosticMessages.cs`) and reporting diagnostics.
     * The `PatcherCodeFixProvider` offers IDE assistance.
 
-3.  **IL Patching (Mono.Cecil) - Orchestrated by [Cosmos.Patcher.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.Patcher)**:
+3.  **IL Patching (Mono.Cecil) - via [Cosmos.Patcher.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.Patcher)**:
     * MSBuild targets (likely from **`Cosmos.Ilc.Build`**) execute the `PatcherTask` (from `Cosmos.Patcher.Build.Tasks`).
     * `PatcherTask` runs the `Cosmos.Patcher` tool.
     * The tool uses **Mono.Cecil** to load the target IL assembly and plug assemblies.
     * It **modifies the IL** of target methods based on `[Plug]` attributes, replacing their bodies with the plug code.
     * The modified (patched) IL assembly (e.g., `Kernel_patched.dll`) is saved.
 
-4.  **NativeAOT Compilation (ILC: Patched IL -> Native `.obj`) - Orchestrated by [Cosmos.Ilc.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.ilc.Build)**:
+4.  **NativeAOT Compilation (ILC: Patched IL -> Native `.obj`) - via [Cosmos.Ilc.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.ilc.Build)**:
     * MSBuild targets (likely from **`Cosmos.Ilc.Build`**) invoke the .NET ILCompiler (ILC).
     * ILC processes the **patched IL assembly** (`Kernel_patched.dll`).
     * It performs tree-shaking and compiles the reachable IL into native object files (`.obj` or `.o`) for the target architecture.
