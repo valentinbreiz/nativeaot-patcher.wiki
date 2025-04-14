@@ -1,4 +1,4 @@
-A **plug** is a mechanism that replaces existing methods, variables, or types with custom implementations to enable platform-specific functionality ([what is a plug?](https://cosmosos.github.io/articles/Kernel/Plugs.html), [Plugs](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Plugs)). 
+A **plug** is a mechanism that replaces existing methods, variables, or types with custom implementations to enable platform-specific functionality ([what is a plug?](https://cosmosos.github.io/articles/Kernel/Plugs.html)). 
 
 ## Cosmos gen3 plug template
 
