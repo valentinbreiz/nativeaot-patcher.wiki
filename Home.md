@@ -4,7 +4,7 @@ Welcome to the nativeaot-patcher wiki!
  - [Kernel Compilation Steps](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Kernel-Compilation-Steps)
  - [Plugs](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Plugs)
  - [Testing](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Testing)
- - [Cosmos.Asm.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Cosmos.ilc.Build)
+ - [Cosmos.Asm.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Cosmos.Asm.Build)
  - [Cosmos.Patcher.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Cosmos.Patcher.Build)
  - [Cosmos.ilc.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Cosmos.ilc.Build)
 
