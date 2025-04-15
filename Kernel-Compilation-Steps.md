@@ -21,8 +21,8 @@ Ensure the following tools and SDKs are installed:
 The build process, orchestrated by MSBuild using tasks and targets from the various `Cosmos.*.Build` components follows these main steps:
 
 1.  **Assembly Compilation (`.asm` -> `.obj`) - via `Cosmos.Asm.Build`**:
-    * Handwritten assembly files (`.asm`) containing low-level routines (e.g., implementations for functions marked `[RuntimeImport]` like `_native_io_*`) are identified.
-    * The MSBuild tasks provided by `Cosmos.Asm.Build` (like `YasmBuildTask`) are executed.
+    * Handwritten assembly files (`.asm`) containing low-level x86 and ARM routines (e.g., implementations for functions marked `[RuntimeImport]` like `_native_io_*`) are identified.
+    * The MSBuild task provided by `Cosmos.Asm.Build`, `YasmBuildTask` is executed.
     * `yasm` is invoked (e.g., with `-felf64`) for each `.asm` file.
     * Resulting object files (e.g., `*.obj`) are generated.
 
