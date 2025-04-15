@@ -3,8 +3,9 @@ Welcome to the nativeaot-patcher wiki!
  ## Documentation
  - [Kernel Compilation Steps](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Kernel-Compilation-Steps)
  - [Plugs](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Plugs)
- - [Liquip.Patcher](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.Patcher)
- - [Liquip.ilc.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Liquip.ilc.Build)
+ - [Cosmos.Asm.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Cosmos.ilc.Build)
+ - [Cosmos.Patcher.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Cosmos.Patcher.Build)
+ - [Cosmos.ilc.Build](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Cosmos.ilc.Build)
  - [Testing](https://github.com/valentinbreiz/nativeaot-patcher/wiki/Testing)
 
 ## Resources
