@@ -28,7 +28,7 @@ The build process, orchestrated by MSBuild using tasks and targets from the vari
 
 2.  **C# Compilation & Static Analysis (`.cs` -> IL `.dll`) - via .NET SDK + `Cosmos.Patcher.Analyzer`**:
     * MSBuild invokes the Roslyn C# compiler.
-    * Kernel source files (`KernelEntry.cs`, `Internal.cs`, `Stdlib.cs`, etc.) are compiled into a standard .NET IL assembly (e.g., `Kernel.dll`).
+    * Kernel source files (`KernelEntry.cs`, `Internal.cs`, `Stdlib.cs`, etc.) are compiled into a standard .NET IL assembly (`Kernel.dll`).
     * During compilation, the **`PatcherAnalyzer`** (from `Cosmos.Patcher.Analyzer`) runs, checking code against plug rules (`DiagnosticMessages.cs`) and reporting diagnostics.
     * The `PatcherCodeFixProvider` offers IDE assistance.
 
